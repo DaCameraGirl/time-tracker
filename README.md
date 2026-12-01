@@ -17,3 +17,18 @@ python timetracker.pyw
 ```
 
 Requires Python 3.x. No extra installs needed.
+
+# time-tracker
+
+Clock in/clock out desktop app to track freelance work sessions
+
+## Live demo
+
+https://dacameragirl.github.io/time-tracker/
+
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
